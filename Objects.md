@@ -8,7 +8,7 @@ This is a list of available objects, extending the ```APP``` namespace
 
 These main constructs are used as the bases for an extended number of objects, placed under their respective _categories_: 
 
-* [APP.Layers](#layers)
+* [APP.Layers](./Objects#layers)
 
 * [Meshes][]
 
@@ -37,5 +37,4 @@ _No additional layers are available at present_
 * APP.Sprites.Static: Intended for objects that don't change through time and/or interaction. 
 
 * APP.Sprites.Animated: Sprites that change through time and/or interaction.
-
 
