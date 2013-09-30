@@ -18,7 +18,7 @@ Following is a list of these objects, listed per category
 
 ## Layers
 
-_No additional layers are available at present_
+_No specialized layers are available at present_
 
 ## Meshes
 
