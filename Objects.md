@@ -10,9 +10,9 @@ These main constructs are used as the bases for an extended number of objects, p
 
 * [APP.Layers](./Objects#layers)
 
-* [Meshes][]
+* [APP.Meshes](./Objects#meshes)
 
-* [Sprites][]
+* [APP.Sprites](./Objects#sprites)
 
 Following is a list of these objects, listed per category 
 
@@ -37,4 +37,3 @@ _No additional layers are available at present_
 * APP.Sprites.Static: Intended for objects that don't change through time and/or interaction. 
 
 * APP.Sprites.Animated: Sprites that change through time and/or interaction.
-
