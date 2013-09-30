@@ -1,6 +1,6 @@
 This is a list of available objects, extending the ```APP``` namespace
 
-* APP.Layer: Every layer is a group of similar objects. Layers are added to ```this.layers``` in the Main3D view
+* *APP.Layer*: Every layer is a group of similar objects. Layers are added to ```this.layers``` in the Main3D view
 
 * APP.Mesh: The base class for any object in the 3D view
 
