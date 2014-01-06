@@ -1,8 +1,3 @@
-<div>
-# Constuct.js
-The WebGL framework you already know
-</div>
-
 ## Features 
 
 Construct.js is build with a modular architecture - thus all the elements are optional. You can choose to use whatever you want based on your application's specific needs.
