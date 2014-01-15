@@ -42,11 +42,8 @@ What can you do with it?
 
 
 [![Side-scroller](http://constructjs.org/assets/img/thumb_placeholder.jpg)](http://constructjs.org/)
-
 [![FPS shooter](http://constructjs.org/assets/img/thumb_placeholder.jpg)](http://constructjs.org/)
-
 [![Multiplayer](http://constructjs.org/assets/img/thumb_placeholder.jpg)](http://constructjs.org/)
-
 [![Screensaver](http://constructjs.org/assets/img/thumb_placeholder.jpg)](http://constructjs.org/)
 
 
