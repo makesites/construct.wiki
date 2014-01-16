@@ -1,4 +1,3 @@
-# References 
 
 Construct.js: http://github.com/makesites/construct
 jQuery Three: https://github.com/makesites/jquery-three 
