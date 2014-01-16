@@ -4,11 +4,14 @@ A lightweight WebGL framework that uses existing open source libraries for fast-
 
 [Separation of concerns](http://en.wikipedia.org/wiki/Separation_of_concerns) in programming 
 
-[Objects](./wiki/objects)
-[API](./wiki/api)
-[Options](./wiki/options)
-[Extensions](./wiki/extensions)
-[References](./wiki/references)
+## Continue reading
+
+* [Architecture](./wiki/architecture)
+* [API](./wiki/api)
+* [Options](./wiki/options)
+* [Objects](./wiki/objects)
+* [Extensions](./wiki/extensions)
+* [References](./wiki/references)
 
 
 ## Tutorials 
