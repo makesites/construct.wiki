@@ -5,6 +5,18 @@ A lightweight WebGL framework that uses existing open source libraries for fast-
 [Separation of concerns](http://en.wikipedia.org/wiki/Separation_of_concerns) in programming 
 
 [Objects](./wiki/objects)
+[API](./wiki/api)
+[Options](./wiki/options)
+[Extensions](./wiki/extensions)
+[References](./wiki/references)
+
+
+## Tutorials 
+
+Here's a few articles to walk you through creating some working examples: 
+
+* [Creating a side scroller](./wiki/Tutorial:-Creating-a-side-scroller)
+
 
 <p>Instrumental components of Construct.js are:</p>
 
