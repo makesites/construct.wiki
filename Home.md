@@ -1,4 +1,4 @@
-![construct equation](http://constructjs.org/assets/img/construct_equation.png)
+![equation](http://constructjs.org/assets/img/construct_equation.png)
 
 A lightweight WebGL framework that uses existing open source libraries for fast-paced and agile development. The Web and particularly WebGL are still tested as a sustainable platform for video games. Mainly this is more of a tooling problem (and experience in using it) rather than a hard limit in existing potential. Created out of this need is an HTML5 framework that leverages existing open source libraries to render 3D graphics, using preconceived conventions while taking a firm stance towards following best practices. That’s Construct.js
 
