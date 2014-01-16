@@ -4,7 +4,7 @@ A lightweight WebGL framework that uses existing open source libraries for fast-
 
 [Separation of concerns](http://en.wikipedia.org/wiki/Separation_of_concerns) in programming 
 
-## Continue reading
+### Continue reading
 
 * [Architecture](./wiki/architecture)
 * [API](./wiki/api)
@@ -46,8 +46,6 @@ Here's a few articles to walk you through creating some working examples:
 <p>The approach to setting these conventions is noteworthy, as Construct.js is built with the foresight to upcoming evolutions of the web platform like EcmaScript 6 and web components using the Shadow DOM(8), and tries to “play nice” with existing web APIs and set standards. Construct.js was created to free web developers, not get them tied to another framework they can’t escape. It won’t try to take over the full development stack or the whole browser viewport. It’ll just be contained to where it’s defined and run the code that’s needed.</p>
 
 
-##
-
 ```
 	function init( app ){
 
@@ -81,3 +79,6 @@ In the context of a web browser, being online is almost a given. Construct.js me
 
 It's like stepping in a chatroom in the middle of a discussion...
 
+## Download 
+
+...
