@@ -4,6 +4,8 @@ A lightweight WebGL framework that uses existing open source libraries for fast-
 
 [Separation of concerns](http://en.wikipedia.org/wiki/Separation_of_concerns) in programming 
 
+[Objects](./wiki/Objects)
+
 <p>Instrumental components of Construct.js are:</p>
 
 <ul>
