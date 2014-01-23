@@ -54,7 +54,7 @@ Using markup:
 
 Here's a few articles to walk you through creating some working examples: 
 
-* [Creating a side scroller](./wiki/Tutorial:-Creating-a-side-scroller)
+* [Creating a side scroller](wiki/Tutorial:-Creating-a-side-scroller)
 
 
 ## Download 
