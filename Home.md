@@ -63,7 +63,7 @@ Here's a few articles that will walk you through creating some working examples:
 
 ## Download 
 
-To start using Constrcut.js download the latest source from the [github repo](http://github.com/makesites/construct)
+To start using Constrcut.js download the latest source from the [github repo](http://github.com/makesites/construct).
 
-Or for one of the open source projects at [Amigame](http://github.com/amigame). 
+Or to jumpstart your development you can fork one of the open source projects at [Amigame](http://github.com/amigame). 
 
