@@ -56,7 +56,7 @@ We can already see that this environment has a terrain, a player and a camera ob
 
 In addition to setting the stage for our 3D scene we want to make it dynamic in some way. Construct.js can assist by automatically adding and configuring dependencies, based on what we want to do. As a common case, we might want to add mouse interactivity. This is done through the [common.input](http://github.com/constructjs/input) extension and we initialize it like this: 
 ```
-construct.input(["mouse"])
+construct.input(["mouse"]);
 ```
 
 After all the config setup is done we initialize our app as such: 
