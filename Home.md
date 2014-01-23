@@ -52,11 +52,14 @@ Using markup:
 
 ## Tutorials 
 
-Here's a few articles to walk you through creating some working examples: 
+Here's a few articles that will walk you through creating some working examples: 
 
 * [Creating a side scroller](wiki/Tutorial:-Creating-a-side-scroller)
 
 
 ## Download 
 
-...
+To start using Constrcut.js download the latest source from the [github repo](http://github.com/makesites/construct)
+
+Or for one of the open source projects at [Amigame](http://github.com/amigame). 
+
