@@ -45,10 +45,22 @@ If for example we want to create a 3D environment, we would define it with marku
 
 The styling properties of the elements will be defined with css, like this:
 
+```
+.player {
+        transform: translate3d( -40px, 0, 0) rotate3d(0, 0, 1, -90deg);
+        color: #00f;
+}
+```
 
 Finally we will initiate Construct.js by including the library in our web page. The main library acts as a dependency loader for all the other scripts that are required. 
 
 ```
+construct.configure(function(){
+
+	//function 
+	construct.register( construct.input(["mouse"]) );
+	
+});
 construct( options, callback );
 ```
 example code..
