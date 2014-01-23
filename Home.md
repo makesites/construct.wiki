@@ -17,9 +17,10 @@ A lightweight, non-intrusive framework for WebGL, built on top of popular open s
 * [Options](wiki/options)
 * [Objects](wiki/objects)
 * [Extensions](wiki/extensions)
+* [References](wiki/references)
 
 
-# Examples
+## Examples
 
 [![Side-scroller](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/scroller)
 [![FPS shooter](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/browsertag)
