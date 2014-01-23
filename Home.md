@@ -2,6 +2,16 @@
 
 A lightweight WebGL framework that uses existing open source libraries for fast-paced and agile development. 
 
+some more info...
+
+
+## Features 
+
+* [Plays nice with popular libraries](wiki/architecture) - Handlebars, jQuery, Backbone are integral parts of the framework.
+* [Modular architecture](wiki/extensions) - all the elements are optional. You can choose to use whatever you want based on your application's specific needs.
+* [Extending web development](wiki/objects) - don't try to shoehorn yourself into a _traditional_ mindset that might not be the most suitable for 3D on the browser. Instead, create 3D as a natural extension of web development.
+
+
 ### Continue reading
 
 * [Architecture](wiki/architecture)
@@ -11,6 +21,34 @@ A lightweight WebGL framework that uses existing open source libraries for fast-
 * [Extensions](wiki/extensions)
 * [References](wiki/references)
 
+
+# Examples
+
+[![Side-scroller](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/scroller)
+[![FPS shooter](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/browsertag)
+[![Multiplayer](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/speedmania)
+[![Screensaver](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/invadersunited)
+
+
+## One minute walkthrough
+
+example code..
+
+```
+	function init( app ){
+
+	}
+	construct( init );
+```
+
+What can you do with it?
+
+
+
+Using markup:
+```
+
+```
 
 ## Tutorials 
 
@@ -42,34 +80,6 @@ Here's a few articles to walk you through creating some working examples:
 <p>Technically Construct.js can be perceived as a binding shell rather than a development framework. More interestingly, Construct.js is not relying solely on JavaScript. Markup has proven its utility in the DOM(7) and separation of concerns(6)  is one of the fundamental principles it’s trying to enforce by using a combination of markup tags, CSS styles and JavaScript. The core belief is that 3D needs to be constructed on the web like all other DOM elements, following the same concepts & conventions.</p>
 
 <p>The approach to setting these conventions is noteworthy, as Construct.js is built with the foresight to upcoming evolutions of the web platform like EcmaScript 6 and web components using the Shadow DOM(8), and tries to “play nice” with existing web APIs and set standards. Construct.js was created to free web developers, not get them tied to another framework they can’t escape. It won’t try to take over the full development stack or the whole browser viewport. It’ll just be contained to where it’s defined and run the code that’s needed.</p>
-
-
-```
-	function init( app ){
-
-	}
-	construct( init );
-```
-
-What can you do with it?
-
-# Examples
-
-
-[![Side-scroller](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/scroller)
-[![FPS shooter](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/browsertag)
-[![Multiplayer](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/speedmania)
-[![Screensaver](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/invadersunited)
-
-
-
-Using markup:
-```
-
-```
-## Features 
-
-Construct.js is build with a modular architecture - thus all the elements are optional. You can choose to use whatever you want based on your application's specific needs.
 
 ## Download 
 
