@@ -32,10 +32,25 @@ Checkout more in the [Showcase](wiki/showcase).
 
 ## One minute walkthrough
 
+The main idea is to extend existing web development to cover 3D, rather than creating a whole different mindset all together. So, as we're used to in traditional web development, we mostly work with HTML for structure, CSS for styling and JavaScript for the binding logic. 
+
+If for example we want to create a 3D environment, we would define it with markup as such:
+```
+<scene>
+	<camera class="perspective" data-fov="30" data-far="4000"></camera>
+	<player></player>
+	<terrain></terrain>
+</scene>
+```
+
+The styling properties of the elements will be defined with css, like this:
+
+
+Finally we will initiate Construct.js by including the library in our web page. The main library acts as a dependency loader for all the other scripts that are required. 
+
 ```
 construct( options, callback );
 ```
-
 example code..
 
 ```
