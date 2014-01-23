@@ -2,15 +2,15 @@ Once construct.js is loaded, it takes up the global namespace ```construct``` an
 
 Main setup actions are the following: 
 
-## .register()
+## .register( [function] )
 
 how you can interact with the library
 
-## .configure()
+## .configure( [function] )
 
 how you can interact with the library
 
-## .lang()
+## .lang( [object] )
 
 how you can interact with the library
 
