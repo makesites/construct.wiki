@@ -32,6 +32,8 @@ Checkout more in the [Showcase](wiki/showcase).
 
 ## One minute walkthrough
 
+Construct.js is initiated by including the library in our web page. The main library acts as a dependency loader for all the other scripts that are required. 
+
 The main idea is to extend existing web development to cover 3D, rather than creating a whole different mindset all together. So, as we're used to in traditional web development, we mostly work with HTML for structure, CSS for styling and JavaScript for the binding logic. 
 
 If for example we want to create a 3D environment, we would define it with markup as such:
@@ -43,7 +45,7 @@ If for example we want to create a 3D environment, we would define it with marku
 </scene>
 ```
 
-The styling properties of the elements will be defined with css, like this:
+We can already see that this environment has a terrain, a player and a camera object. The styling properties of these elements will be defined with css, like this:
 
 ```
 .player {
@@ -52,33 +54,22 @@ The styling properties of the elements will be defined with css, like this:
 }
 ```
 
-Finally we will initiate Construct.js by including the library in our web page. The main library acts as a dependency loader for all the other scripts that are required. 
-
+In addition to setting the stage for our 3D scene we want to make it dynamic in some way. Construct.js can assist by automatically adding and configuring dependencies, based on what we want to do. As a common case, we might want to add mouse interactivity. This is done through the [common.input](http://github.com/constructjs/input) extension and we initialize it like this: 
 ```
-construct.configure(function(){
+construct.input(["mouse"])
+```
 
-	//function 
-	construct.register( construct.input(["mouse"]) );
-	
-});
+After all the config setup is done we initialize our app as such: 
+```
 construct( options, callback );
 ```
-example code..
+
+There's detailed info on the [options](wiki/options) you can use. The callback returns a [backbone.app](http://github.com/makesites/backbone-app) object. You are free to include anything else that may be complementary in the callback (ex. web sockets, social APIs)
 
 ```
-	function init( app ){
+callback: function( app ){
 
-	}
-	construct( init );
-```
-
-What can you do with it?
-
-
-
-Using markup:
-```
-
+}
 ```
 
 ## Tutorials 
