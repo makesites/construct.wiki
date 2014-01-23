@@ -1,6 +1,13 @@
+## Mindset
+
 The Web and particularly WebGL are still tested as a sustainable platform for 3D applications. Mainly this is more of a tooling problem (and experience in using it) rather than a hard limit in existing potential. Created out of this need is an HTML5 framework that leverages existing open source libraries to render 3D graphics, using preconceived conventions while taking a firm stance towards following best practices. That’s Construct.js
 
 [Separation of concerns](http://en.wikipedia.org/wiki/Separation_of_concerns) in programming 
+
+
+## Vision
+
+Construct.js is a framework focused around WebGL apps that uses popular open source libraries as dependencies. It's aim is to enhance rapid development, while being a lightweight wrapper that preserves all the set conventions of the dependency libraries.
 
 Summary
 
