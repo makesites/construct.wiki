@@ -1,9 +1,9 @@
 ![equation](http://constructjs.org/assets/img/construct_equation.png)
 
+a lightweight, non-intrusive framework for WebGL using popular open source libs as dependencies 
+
 A lightweight WebGL framework that uses existing open source libraries for fast-paced and agile development. 
 Construct.js is a framework focused around WebGL apps that uses popular open source libraries as dependencies. It's aim is to enhance rapid development, while being a lightweight wrapper that preserves all the set conventions of the dependency libraries.
-
-some more info...
 
 
 ## Features 
