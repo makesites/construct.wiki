@@ -32,6 +32,10 @@ Checkout more in the [Showcase](wiki/showcase).
 
 ## One minute walkthrough
 
+```
+construct( options, callback );
+```
+
 example code..
 
 ```
