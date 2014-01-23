@@ -2,7 +2,7 @@ These are the options supported when initializing ```construct()```:
 
 * **libs**: an alternative js dependency object to overwrite the default. Follows the [Require.js config spec](http://requirejs.org/docs/api.html#config)
 
-## Roadmap
+### Roadmap
 
 Here are some of the options that we are looking into testing and _potentially_ including in the future: 
 
