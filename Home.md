@@ -58,10 +58,10 @@ What can you do with it?
 # Examples
 
 
-[![Side-scroller](http://constructjs.org/assets/img/thumb_placeholder.jpg)](http://constructjs.org/)
-[![FPS shooter](http://constructjs.org/assets/img/thumb_placeholder.jpg)](http://constructjs.org/)
-[![Multiplayer](http://constructjs.org/assets/img/thumb_placeholder.jpg)](http://constructjs.org/)
-[![Screensaver](http://constructjs.org/assets/img/thumb_placeholder.jpg)](http://constructjs.org/)
+[![Side-scroller](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/scroller)
+[![FPS shooter](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/browsertag)
+[![Multiplayer](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/speedmania)
+[![Screensaver](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/invadersunited)
 
 
 
