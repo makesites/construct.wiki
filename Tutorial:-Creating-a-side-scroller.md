@@ -117,7 +117,7 @@ construct.configure(function(){
 });
 ```
 
-Note that this logic is enclosed in a  construct.configure method - that way we guarantee that the objects we’re using are available. The list of available objects is essentially a series of extensions of basic Backbone.js constructs and you may rely on the basic set that comes with the lib, which cover most cases, or create your own. Lookup the detailed list of [core objects](wiki/objects) at the wiki. 
+Note that this logic is enclosed in a  construct.configure method - that way we guarantee that the objects we’re using are available. The list of available objects is essentially a series of extensions of basic Backbone.js constructs and you may rely on the basic set that comes with the lib, which cover most cases, or create your own. Lookup the detailed list of [core objects](objects) at the wiki. 
 
 The constructs by themselves are merely blueprints - we need a binding structure that will instantiate all the objects in our scene. This is also where we will launch the 3D environment: 
 
