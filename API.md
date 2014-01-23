@@ -4,13 +4,13 @@ Main setup actions are the following:
 
 ## .register( [function] )
 
-how you can interact with the library
+This is how you initiate extensions, that act as middleware. 
 
 ## .configure( [function] )
 
-how you can interact with the library
+This is how you inject logic that gets executed when all dependencies are loaded, aka on initialization. 
 
 ## .lang( [object] )
 
-how you can interact with the library
+This is how you can extend language support in your app - language strings are saved in ```window.locale```
 
