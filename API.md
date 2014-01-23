@@ -1,16 +1,19 @@
-Once construct.js is loaded, it takes up the global namespace ```construct``` and all operations can be done through methods in that namespace. 
+Once Construct.js is loaded, it takes up the global namespace ```construct``` and all operations can be done through methods in that namespace. 
 
 Main setup actions are the following: 
 
+## .config()
+
+Returns the full dependency object as used in require.config
 ## .register( [function] )
 
-This is how you initiate extensions, that act as middleware. 
+Connects objects, like extensions and potentially other middleware, with the ```update``` trigger. 
 
 ## .configure( [function] )
 
-This is how you inject logic that gets executed when all dependencies are loaded, aka on initialization. 
+Sets logic that will run on initialization, when all dependencies are loaded. 
 
 ## .lang( [object] )
 
-This is how you can extend language support in your app - language strings are saved in ```window.locale```
+This is how you can extend language support, used for localisation - language strings are saved in ```window.locale```
 
