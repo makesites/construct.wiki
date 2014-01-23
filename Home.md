@@ -27,7 +27,7 @@ A lightweight, non-intrusive framework for WebGL, built on top of popular open s
 [![Multiplayer](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/speedmania)
 [![Screensaver](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/invadersunited)
 
-Checkout more in the [Showcase section](wiki/showcase)
+Checkout more in the [Showcase](wiki/showcase).
 
 
 ## One minute walkthrough
