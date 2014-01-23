@@ -4,7 +4,7 @@ A lightweight WebGL framework that uses existing open source libraries for fast-
 
 ### Continue reading
 
-* [Architecture](./architecture)
+* [Architecture](wiki/architecture)
 * [API](./api)
 * [Options](./options)
 * [Objects](./objects)
