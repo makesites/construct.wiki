@@ -22,10 +22,10 @@ A lightweight, non-intrusive framework for WebGL, built on top of popular open s
 
 ## Examples
 
-[![Side-scroller](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/scroller)
-[![FPS shooter](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/browsertag)
-[![Multiplayer](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/speedmania)
-[![Screensaver](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/invadersunited)
+[![Side-scroller](http://constructjs.org/assets/img/thumb_placeholder.jpg =320x180)](https://github.com/amigame/scroller)
+[![FPS shooter](http://constructjs.org/assets/img/thumb_placeholder.jpg =320x180)](https://github.com/amigame/browsertag)
+[![Multiplayer](http://constructjs.org/assets/img/thumb_placeholder.jpg =320x180)](https://github.com/amigame/speedmania)
+[![Screensaver](http://constructjs.org/assets/img/thumb_placeholder.jpg =320x180)](https://github.com/amigame/invadersunited)
 
 Checkout more in the [Showcase](wiki/showcase).
 
@@ -81,7 +81,7 @@ A few articles that will walk you through creating some working examples:
 
 ## Download 
 
-To start using Constrcut.js download the latest source from the [github repo](http://github.com/makesites/construct).
+To start using Construct.js download the latest source from the [github repo](http://github.com/makesites/construct).
 
 Or to jumpstart your development you can fork one of the open source projects at [Amigame](http://github.com/amigame). 
 
