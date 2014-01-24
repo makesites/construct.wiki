@@ -1,4 +1,4 @@
-Some applications that are using Construct.js
+Some applications of Construct.js - [add your own](https://github.com/constructjs/constructjs.github.com#usage)
 
 [![ComicsGL](http://constructjs.org/media/showcase/comicsgl.jpg)](http://comicsgl.com/)
 [![Havenbase](http://constructjs.org/media/showcase/havenbase.jpg)](http://havenbase.com/)
