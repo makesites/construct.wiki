@@ -22,6 +22,8 @@ A lightweight, non-intrusive framework for WebGL, built on top of popular open s
 
 ## Examples
 
+Some of the websites using Construct.js right now: 
+
 [![ComicsGL](http://constructjs.org/media/showcase/comicsgl.jpg)](http://comicsgl.com)
 [![Havenbase](http://constructjs.org/media/showcase/havenbase.jpg)](http://havenbase.com)
 [![Scroller](http://constructjs.org/media/showcase/scroller.jpg)](http://github.com/amigame/scroller)
