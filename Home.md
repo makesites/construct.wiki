@@ -48,7 +48,7 @@ If for example we want to create a 3D environment, we would define it with marku
 We can already see that this environment has a terrain, a player and a camera object. The styling properties of these elements will be defined with css, like this:
 
 ```
-.player {
+player {
         transform: translate3d( -40px, 0, 0) rotate3d(0, 0, 1, -90deg);
         color: #00f;
 }
