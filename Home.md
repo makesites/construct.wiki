@@ -74,10 +74,10 @@ callback: function( app ){
 
 ## Tutorials 
 
-Here's a few articles that will walk you through creating some working examples: 
+A few articles that will walk you through creating some working examples: 
 
-* [Creating a side scroller](wiki/Tutorial:-Creating-a-side-scroller)
-
+* [Simple side scroller](wiki/Tutorial:-Simple-side-scroller)
+* [Dynamic maze generator](wiki/Tutorial:-Dynamic-maze-generator)
 
 ## Download 
 
