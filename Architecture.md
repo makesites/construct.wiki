@@ -23,7 +23,7 @@ Technically Construct.js can be perceived as a binding shell rather than a devel
 
 Setting these conventions is a noteworthy approach, as they are built with the foresight to upcoming evolutions of the web platform like EcmaScript 6 and web components using the [Shadow DOM](http://www.html5rocks.com/en/tutorials/webcomponents/shadowdom/), and tries to _play nice_ with existing web APIs and set standards. 
 
-## Goal
+### Goal
 
 Construct.js was created to free web developers, not get them tied to another framework they can’t escape. It won’t try to take over the full development stack or the whole browser viewport. It’ll just be contained to where it’s defined and run the code that’s needed.
 
