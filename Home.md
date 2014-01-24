@@ -32,7 +32,7 @@ Checkout more in the [Showcase](wiki/showcase).
 
 ## One minute walkthrough
 
-Construct.js is loaded simple by including the library in a web page. The main library acts as a dependency loader for all the other scripts that may be required. 
+Construct.js is loaded simply by including the library in a web page. The main library acts as a dependency loader for all the other scripts that may be required. 
 
 The main idea is to extend existing web development to cover 3D, rather than creating a whole different mindset all together. So, as we're used to in traditional web development, we mostly work with HTML for structure, CSS for styling and JavaScript for the binding logic. 
 
