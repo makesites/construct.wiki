@@ -7,7 +7,7 @@ A lightweight, non-intrusive framework for WebGL, built on top of popular open s
 
 * [Plays nice with popular libraries](wiki/architecture) - Handlebars, jQuery, Backbone are integral parts of the framework. In addition, it’ll just be contained to where it’s defined and not take control of the whole browser window. 
 * [Modular architecture](wiki/extensions) - all the elements are optional. You can choose to use whatever you want based on your application's specific needs.
-* [Extending web development](wiki/objects) - don't try to shoehorn yourself into a _traditional_ mindset that might not be the most suitable for 3D on the browser. Instead, create 3D as a natural extension of web development.
+* [Extending web development](wiki/objects) - don't try to shoehorn your development into a _traditional_ 3D pipeline that might not be the most suitable for the browser. Instead, create 3D as a natural extension of web development.
 
 
 ### Continue reading
