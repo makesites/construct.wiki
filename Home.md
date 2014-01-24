@@ -22,10 +22,9 @@ A lightweight, non-intrusive framework for WebGL, built on top of popular open s
 
 ## Examples
 
-[![Side-scroller](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/scroller)
-[![FPS shooter](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/browsertag)
-[![Multiplayer](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/speedmania)
-[![Screensaver](http://constructjs.org/assets/img/thumb_placeholder.jpg)](https://github.com/amigame/invadersunited)
+[![Havenbase](http://constructjs.org/media/showcase/havenbase.jpg)](https://havenbase.com)
+[![ComicsGL](http://constructjs.org/media/showcase/comicsgl.jpg)](https://comicsgl.com)
+[![Scroller](http://constructjs.org/media/showcase/scroller.jpg)](https://github.com/amigame/scroller)
 
 Checkout more in the [Showcase](wiki/showcase).
 
