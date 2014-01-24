@@ -262,7 +262,7 @@ Ultimately, the updated code for the objects and layers is as follows:
 		}
 	});
 ```
-Congratulations! You’ve built a screensaver :D There’s no real game without user interaction so lets try to move our player object around using the arrow keys. Input is handled as an extension of Construct.js - there’s a whole extensions directory(11) to add more features as needed.
+Congratulations! You’ve built a screensaver :D There’s no real game without user interaction so lets try to move our player object around using the arrow keys. Input is handled as an extension of Construct.js - there’s a whole [extensions directory](https://github.com/constructjs) to add more features as needed.
 ```
 <!-- extenstions -->
 <script type="text/javascript" src="//rawgithub.com/constructjs/input/0.2.0/build/construct.input.js"></script>
@@ -306,17 +306,13 @@ We’ve already covered a lot of ground but there’s so much more we can do. To
 
 Hope you enjoyed the tutorial so far. 
 
-For now, you can find the complete source code for this first part at: 
-https://gist.github.com/tracend/6449503 
+[View the complete source code](https://gist.github.com/tracend/6449503)
 
-And the working demo of the game this far: 
-http://rawgithub.com/tracend/6449503/raw/game.html
+[Play a working demo](http://rawgithub.com/tracend/6449503/raw/game.html)
 
-Construct.js is open source and you are free to participate in its development on Github: 
-http://github.com/makesites/construct 
 
 ## Credits
 
-Written by Makis Tracend ( @tracend )
+Written by Makis Tracend ( [@tracend](http://github.com/tracend) )
 
-All content copyrighted - CC BY-NC-ND (http://creativecommons.org/licenses/by-nc-nd/3.0/)
+All content copyrighted - [CC BY-NC-ND](http://creativecommons.org/licenses/by-nc-nd/3.0/)
