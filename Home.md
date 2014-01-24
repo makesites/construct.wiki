@@ -13,7 +13,7 @@ A lightweight, non-intrusive framework for WebGL, built on top of popular open s
 ### Continue reading
 
 * [Architecture](wiki/architecture)
-* [API](wiki/API)
+* [Methods](wiki/methods)
 * [Options](wiki/options)
 * [Objects](wiki/objects)
 * [Extensions](wiki/extensions)
