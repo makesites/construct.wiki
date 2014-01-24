@@ -20,13 +20,10 @@ To make the necessary bindings between 3D and the DOM, instrumental components o
 * [Backbone APP](https://github.com/makesites/backbone-app) - an extension library for Backbone.js that includes a number of common conventions under the ```app``` namespace. 
 
 
-Technically Construct.js can be perceived as a binding shell rather than a development framework. More interestingly, it is not relying solely on JavaScript. Markup has proven its utility in the DOM and **[separation of concerns](http://en.wikipedia.org/wiki/Separation_of_concerns) is one of the fundamental principles** it’s trying to enforce by using a combination of markup tags, CSS styles and JavaScript. The core belief is that 3D needs to be constructed on the web like all other DOM elements, following the same concepts & conventions.
+Technically Construct.js can be perceived as a binding shell rather than a development framework. More interestingly, it is not relying solely on JavaScript. Markup has proven its utility in the DOM and **[separation of concerns](http://en.wikipedia.org/wiki/Separation_of_concerns) is one of the fundamental principles** Construct.js is trying to enforce; by using a combination of markup tags, CSS styles and JavaScript. The core belief is that 3D needs to be constructed on the web like all other DOM elements, following the same concepts & conventions.
 
-Setting these conventions is a noteworthy approach, as they are built with the foresight to upcoming evolutions of the web platform like [ECMAScript 6](https://developer.mozilla.org/en-US/docs/Web/JavaScript/ECMAScript_6_support_in_Mozilla) and web components using the [Shadow DOM](http://www.html5rocks.com/en/tutorials/webcomponents/shadowdom/), and tries to _play nice_ with existing web APIs and set standards. 
+Setting these conventions is done with the foresight to upcoming evolutions of the web platform like [ECMAScript 6](https://developer.mozilla.org/en-US/docs/Web/JavaScript/ECMAScript_6_support_in_Mozilla) and web components using [Shadow DOM](http://www.html5rocks.com/en/tutorials/webcomponents/shadowdom/), and the library tries to respect (and not override) any of the existing web APIs or set standards. 
 
 ### Goal
 
 Construct.js was created to free web developers, not get them tied to another framework they can’t escape. It won’t try to take over the full development stack or the whole browser viewport. It’ll just be contained to where it’s defined and run the code that’s needed.
-
-
-
