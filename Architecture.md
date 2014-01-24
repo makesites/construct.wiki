@@ -1,9 +1,10 @@
 ## Mindset
 
-The Web and particularly WebGL are still tested as a sustainable platform for 3D applications. Mainly this is more of a tooling problem (and experience in using it) rather than a hard limit in existing potential. Created out of this need is an HTML5 framework that leverages existing open source libraries to render 3D graphics, using preconceived conventions while taking a firm stance towards following best practices. That’s Construct.js
+The Web and particularly WebGL are still tested as a sustainable platform for 3D applications. Mainly this is more of a tooling problem (and experience in using it) rather than a hard limit in existing potential. 
 
-[Separation of concerns](http://en.wikipedia.org/wiki/Separation_of_concerns) in programming 
+On the other hand, web development has a tradition that is unique and rather different from native development, where 3D used to live till now. Thus there's a need for 3D to be _reformed_ in a way that it meets existing web development standards, rather than going the other route and porting existing native 3D frameworks on the Web. 
 
+Created out of this need is Construct.js, an HTML5 framework that leverages existing open source libraries to render 3D graphics, using preconceived conventions while taking a firm stance towards following best practices. 
 
 ## Concept
 
@@ -13,10 +14,8 @@ Summary
 
 An introductory tutorial on a lightweight WebGL framework that uses existing open source libraries for fast-paced and agile development. 
 
+[Separation of concerns](http://en.wikipedia.org/wiki/Separation_of_concerns) in programming 
 
-Article:
-
-Created out of this need is an HTML5 framework that leverages existing open source libraries to render 3D graphics, using preconceived conventions while taking a firm stance towards following best practices. That’s Construct.js(1)
 
 Instrumental components of Construct.js are: 
 * [jQuery Three](https://github.com/makesites/jquery-three), a jQuery plugin that connects Three.js with markup tags
@@ -25,9 +24,9 @@ Instrumental components of Construct.js are:
 
 Construct.js can be used to generate any sort of 3D on the browser but is predominantly curated for interactive 3D, mostly applied in video games. 
 
-Before we start using it, maybe addressing some on the obvious criticisms is appropriate. 
+Before we move on, maybe addressing some on the obvious criticisms is appropriate. 
 
-What’s the point? 
+## What’s the point? 
 
 There are many game development frameworks out there that run natively on devices using compiled code. They are optimized and can deploy across platforms. I have had the pleasure to use most of them throughout the years and they do have their strong points. Creating a codebase with one of those frameworks is reasonable, as long as there’s the understanding 
 that the application you create will only work using the selected framework, which in most cases is proprietary technology that requires licensing. 
