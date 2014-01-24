@@ -1,4 +1,4 @@
-## Mindset
+### Mindset
 
 The Web and particularly WebGL are still tested as a sustainable platform for 3D applications. Mainly this is more of a tooling problem (and experience in using it) rather than a hard limit in existing potential. 
 
@@ -6,7 +6,7 @@ On the other hand, web development has a tradition that is unique and rather dif
 
 Created out of this need is Construct.js, an HTML5 framework that leverages existing open source libraries to render 3D graphics, using preconceived conventions while taking a firm stance towards following best practices. 
 
-## Concept
+### Concept
 
 What is we could have the same _building blocks_ like markup, stylesheets to build 3D environments and combine them with existing js libraries to manipulate the 3D content. 
 
@@ -22,6 +22,8 @@ To make the necessary bindings between 3D and the DOM, instrumental components o
 Technically Construct.js can be perceived as a binding shell rather than a development framework. More interestingly, Construct.js is not relying solely on JavaScript. Markup has proven its utility in the DOM and **[separation of concerns](http://en.wikipedia.org/wiki/Separation_of_concerns) is one of the fundamental principles** it’s trying to enforce by using a combination of markup tags, CSS styles and JavaScript. The core belief is that 3D needs to be constructed on the web like all other DOM elements, following the same concepts & conventions.
 
 Setting these conventions is a noteworthy approach, as they are built with the foresight to upcoming evolutions of the web platform like EcmaScript 6 and web components using the [Shadow DOM](http://www.html5rocks.com/en/tutorials/webcomponents/shadowdom/), and tries to _play nice_ with existing web APIs and set standards. 
+
+## Goal
 
 Construct.js was created to free web developers, not get them tied to another framework they can’t escape. It won’t try to take over the full development stack or the whole browser viewport. It’ll just be contained to where it’s defined and run the code that’s needed.
 
