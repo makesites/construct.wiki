@@ -15,6 +15,7 @@ The main idea is to extend existing web development to cover 3D, rather than cre
 In comparison, other HTML5 framework have similar feature set, namespace definitions as they try the _all under one roof_ approach. Construct.js is in fact defying this practice by depending on popular libraries like [Backbone.js](http://backbonejs.org/), [Underscore](http://underscorejs.org/), [Handlebars](http://handlebarsjs.com/), [Three,js](http://threejs.org/), [jQuery](http://jquery.com/) and [Require.js](http://requirejs.org/). It’s non-intrusive and all conventions can be overridden.
 
 To make the necessary bindings between 3D and the DOM, instrumental components of Construct.js are: 
+
 * [jQuery Three](https://github.com/makesites/jquery-three), a jQuery plugin that connects Three.js with markup tags
 * [Backbone APP](https://github.com/makesites/backbone-app) - an extension library for Backbone.js that includes a number of common conventions under the ```app``` namespace. 
 
