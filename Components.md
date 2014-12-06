@@ -6,7 +6,7 @@ http://github.com/construct-components
 Developers are encouraged to extend the core library with their own components, that could be either app specific or re-usable in nature. 
  
 The template for any given component is at: 
-http://github.com/construct-components/component
+http://github.com/constructjs/component
 
 Collections are compiled for types of components, to shorten the dependency list on the application level. 
 
