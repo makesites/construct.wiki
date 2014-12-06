@@ -62,8 +62,8 @@ construct-physics
 
 ```html
 <x-construct>
-	<scene is=“construct-scene”>
-		<water is=“construct-water”>
+	<scene>
+		<sea is=“construct-water”></sea>
 	</scene>
 </x-construct>
 ```
