@@ -56,6 +56,37 @@ construct-objects
 construct-physics
 
 
+	<div class="construct">
+		<construct-water></construct-water>
+	</div>
+
+	<div class="construct">
+		<elem-steam></element-steam>
+		<elem-rain></element-rain>
+		<elem-fire></element-fire>
+		<elem-smoke></element-smoke>
+		<elem-water></element-water>
+		<elem-clouds></element-clouds>
+	</div>
+
+
+	<div class="construct">
+		<obj-crate></object-crate>
+
+		<obj-sprite></object-sprite>
+
+		<obj-crate></object-crate>
+		<obj-barrel></object-barrel>
+		<obj-rock></object-rock>
+		<obj-tree></object-tree>
+	</div>
+
+
+	<div class="construct">
+		<char-player></character-player>
+		<char-player></avatar-player>
+		<char-npc></avatar-npc>
+	</div>
 
 ## Sample application
 
