@@ -1,7 +1,16 @@
+Functionality is encapsulated in independent components, which communicate with the main lib using the ```construct`` object loaded in the global namespace. 
 
-elem-water 
-construct.elem.water 
+The officially supported list of components are available at: 
+http://github.com/construct-components
 
+Developers are encouraged to extend the core library with their own components, that could be either app specific or re-usable in nature. 
+ 
+The template for any given component is at: 
+http://github.com/construct-components/component
+
+Collections are compiled for types of components, to shorten the dependency list on the application level. 
+
+## 
 construct-asset
 construct-terrain
 
