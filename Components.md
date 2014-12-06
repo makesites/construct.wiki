@@ -8,20 +8,23 @@ construct-terrain
 object-lod
 
 
-<link type=“import” href=“components/constuct-elements”>
+<link type=“import” href=“components/construct-elements”>
 
 construct-water
 construct-fog
 construct-rain
 
 
-<link type=“import” href=“components/constuct-nature”>
+<link type=“import” href=“components/construct-nature”>
 
 construct-tree
 construct-bush
 construct-grass
+<grass is="construct-grass">
+app.ui.slider
+construct.grass
 
-<link type=“import” href=“components/constuct-city”>
+<link type=“import” href=“components/construct-city”>
 
 construct-building
 construct-road
