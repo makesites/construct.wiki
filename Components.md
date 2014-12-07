@@ -19,10 +19,6 @@ object-lod
 
 <link type=“import” href=“components/construct-elements”>
 
-construct-water
-construct-fog
-construct-rain
-
 
 <link type=“import” href=“components/construct-nature”>
 
@@ -67,12 +63,15 @@ construct-physics
 		<elem-smoke></element-smoke>
 		<elem-water></element-water>
 		<elem-clouds></element-clouds>
+
+construct-water
+construct-fog
+construct-rain
 	</div>
 
 
 	<div class="construct">
-		<obj-crate></object-crate>
-
+	
 		<obj-sprite></object-sprite>
 
 		<obj-crate></object-crate>
