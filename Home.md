@@ -73,6 +73,11 @@ callback: function( app ){
 }
 ```
 
+## Education
+
+Learn real coding. Not pseudocode, not proprietary schemas. Based on Open standards, ES6 this experience will walk you straight into professional practices. 
+
+
 ## Tutorials 
 
 A few articles that will walk you through creating some working examples: 
