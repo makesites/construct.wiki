@@ -1,4 +1,4 @@
-![equation](http://constructjs.org/assets/img/construct_equation.png)
+![equation](http://construct.tech/assets/img/construct_equation.png)
 
 A lightweight, non-intrusive framework for WebGL, built on top of popular open source libs. Construct.js aims to enforce rapid development, treat 3D as an extension of (regular) web development, and stay true to all set conventions of the dependency libraries. It can be used to generate any sort of 3D on the browser but is predominantly curated for interactive 3D, mostly found in video games. 
 
@@ -24,9 +24,9 @@ A lightweight, non-intrusive framework for WebGL, built on top of popular open s
 
 Some of the websites using Construct.js right now: 
 
-[![ComicsGL](http://constructjs.org/media/showcase/comicsgl.jpg)](http://comicsgl.com/)
-[![Havenbase](http://constructjs.org/media/showcase/havenbase.jpg)](http://havenbase.com/)
-[![Scroller](http://constructjs.org/media/showcase/scroller.jpg)](http://github.com/amigame/scroller)
+[![ComicsGL](http://construct.tech/media/showcase/comicsgl.jpg)](http://comicsgl.com/)
+[![Havenbase](http://construct.tech/media/showcase/havenbase.jpg)](http://havenbase.com/)
+[![Scroller](http://construct.tech/media/showcase/scroller.jpg)](http://github.com/amigame/scroller)
 
 Checkout more in the [Showcase](wiki/showcase).
 
